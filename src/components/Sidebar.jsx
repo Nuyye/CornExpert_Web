@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { GiGoat } from "react-icons/gi"
 import { RiDashboardLine, RiVirusLine, RiSearchEyeLine, RiBookOpenLine, RiSeedlingFill, RiAdminLine, RiLockUnlockLine, RiNewspaperLine, RiCloseLine } from "react-icons/ri"
 
 // Terima Props isOpen dan closeSidebar dari App.jsx
@@ -8,19 +9,19 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
   
   // LOGIC ADMIN
   const [isAdmin] = useState(() => {
-    return localStorage.getItem('CORN_ADMIN') === 'true'
+    return localStorage.getItem('GOAT_ADMIN') === 'true'
   })
 
   const handleAdminAccess = () => {
     if (isAdmin) {
         if(window.confirm("Keluar dari Mode Admin?")) {
-            localStorage.removeItem('CORN_ADMIN')
+            localStorage.removeItem('GOAT_ADMIN')
             window.location.reload()
         }
     } else {
         const pass = prompt("Masukkan Password Developer:")
         if (pass === "petani123") { 
-            localStorage.setItem('CORN_ADMIN', 'true')
+            localStorage.setItem('GOAT_ADMIN', 'true')
             alert("Mode Admin Aktif!")
             window.location.reload()
         }
@@ -38,7 +39,7 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
       <div className="d-flex align-items-center justify-content-between mb-4 mt-2 px-2">
           <Link to="/dashboard" className="d-flex align-items-center text-white text-decoration-none gap-3" onClick={closeSidebar}>
             <div className="bg-white p-2 rounded-3 d-flex align-items-center justify-content-center" style={{width: 40, height: 40}}>
-                <RiSeedlingFill className="text-success" size={24}/>
+                <GiGoat className="text-success" size={24}/>
             </div>
             <div style={{lineHeight: '1.2'}}>
                 <span className="fs-5 fw-bold tracking-wide d-block">GoatExpert</span>
