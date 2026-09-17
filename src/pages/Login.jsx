@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { supabase } from '../supabaseClient'
 import { useNavigate, Link } from 'react-router-dom'
-import { RiSeedlingFill, RiUserAddLine } from "react-icons/ri"
+import { GiGoat, RiUserAddLine } from "react-icons/ri"
 
 const Login = () => {
   const [email, setEmail] = useState('')
@@ -38,7 +38,7 @@ const Login = () => {
           
           <div className="text-center mb-4">
             <div className="bg-success bg-opacity-10 p-3 rounded-circle d-inline-flex mb-3">
-                <RiSeedlingFill size={40} className="text-success" />
+                <GiGoat size={40} className="text-success" />
             </div>
             <h4 className="fw-bold text-dark">Welcome Peternak!</h4>
             <p className="text-muted small">Silakan masuk untuk akses sistem.</p>

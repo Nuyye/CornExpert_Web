@@ -55,7 +55,7 @@ const Topbar = () => {
                     <input 
                         type="text" 
                         className="form-control bg-transparent border-0 shadow-none small"
-                        placeholder="Cari penyakit (Ketik: Bulai)..."
+                        placeholder="Cari penyakit (Ketik: Scabies)..."
                         value={searchTerm}
                         onChange={handleSearch}
                     />

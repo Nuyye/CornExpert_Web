@@ -25,7 +25,7 @@ const NewsWidget = () => {
       <div className="card-header bg-white py-3 px-4 border-bottom d-flex justify-content-between align-items-center">
         <h6 className="fw-bold m-0 text-dark d-flex align-items-center gap-2">
            <RiGovernmentLine className="text-success" size={20}/> 
-           Info Tani & Kebijakan
+           Info Ternak & Kesehatan
         </h6>
       </div>
       
