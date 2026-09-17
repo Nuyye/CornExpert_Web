@@ -1,11 +1,11 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { FiArrowRight, FiCheckCircle, FiCpu, FiShield, FiPlay } from "react-icons/fi"
-import { RiSeedlingFill } from "react-icons/ri"
+import { GiGoat } from "react-icons/gi";
 
 // --- 1. IMPORT GAMBAR DARI ASSETS ---
 // Pastikan nama file sama persis (bg-jagung.jpg)
-import bgImage from '../assets/bg-jagung.jpg'
+import bgImage from '../assets/bg-kambing.jpg'
 
 function Home() {
   return (
@@ -16,10 +16,14 @@ function Home() {
            style={{ backgroundColor: 'rgba(255, 255, 255, 0.95)', backdropFilter: 'blur(10px)' }}>
         <div className="container">
           <div className="d-flex align-items-center gap-2">
+             
+             {/* --- INI LOGO KAMBINGNYA --- */}
              <div className="bg-success rounded-3 p-2 d-flex align-items-center justify-content-center" style={{ width: 40, height: 40 }}>
-                <RiSeedlingFill color="white" size={24} />
+                <GiGoat color="white" size={24} />
              </div>
-             <h5 className="mb-0 fw-bold" style={{ color: '#14532d' }}>CornExpert</h5>
+             {/* --------------------------- */}
+
+             <h5 className="mb-0 fw-bold" style={{ color: '#14532d' }}>GoatExpert</h5>
           </div>
           <div>
             <Link to="/login" className="btn rounded-pill px-4 fw-bold" 
@@ -54,13 +58,12 @@ function Home() {
             </div>
             
             <h1 className="display-3 fw-bold mb-4" style={{ lineHeight: '1.2', textShadow: '0 2px 10px rgba(0,0,0,0.3)' }}>
-              Solusi Cerdas Petani <br/> 
-              <span style={{ color: '#fbbf24' }}>Panen Jagung Melimpah</span>
+              Deteksi Dini <br/> 
+              <span style={{ color: '#fbbf24' }}>Penyakit Kambing</span>
             </h1>
             
             <p className="lead mb-5 px-md-5 mx-auto text-white-50" style={{ maxWidth: '700px' }}>
-              Deteksi penyakit tanaman jagung lebih awal dengan teknologi AI. 
-              Tingkatkan kualitas hasil panen Anda tanpa khawatir serangan hama yang terlambat ditangani.
+              Deteksi dini penyakit kambing kesayangan Anda dengan metode Certainty Factor yang akurat. Cegah risiko penularan dan pastikan kesehatan ternak terjaga optimal tanpa khawatir salah penanganan.
             </p>
             
             <div className="d-flex gap-3 justify-content-center flex-column flex-sm-row">
@@ -106,7 +109,7 @@ function Home() {
           <div className="row justify-content-center mb-5">
              <div className="col-md-8 text-center">
                 <h6 className="text-success fw-bold text-uppercase ls-2">Kenapa Memilih Kami?</h6>
-                <h2 className="fw-bold text-dark">Teknologi Pertanian Masa Depan</h2>
+                <h2 className="fw-bold text-dark">Teknologi Perternakan Masa Depan</h2>
              </div>
           </div>
 
@@ -117,7 +120,7 @@ function Home() {
                     <FiCpu size={32} className="text-success" />
                  </div>
                  <h4 className="fw-bold text-dark mb-3">AI Powered</h4>
-                 <p className="text-muted">Menggunakan algoritma Case Based Reasoning (CBR) yang mampu belajar dari kasus-kasus sebelumnya.</p>
+                 <p className="text-muted">Menggunakan algoritma Certainty Factor (CF) yang mampu memberikan tingkat keyakinan pasti dalam mendiagnosa penyakit ternak.</p>
                </div>
              </div>
              <div className="col-md-4">
@@ -135,7 +138,7 @@ function Home() {
                     <FiCheckCircle size={32} className="text-primary" />
                  </div>
                  <h4 className="fw-bold text-dark mb-3">User Friendly</h4>
-                 <p className="text-muted">Tampilan dirancang sangat sederhana agar mudah digunakan oleh petani di lapangan.</p>
+                 <p className="text-muted">Tampilan dirancang sangat sederhana dan responsif agar mudah digunakan oleh peternak langsung dari kandang.</p>
                </div>
              </div>
           </div>
@@ -146,7 +149,7 @@ function Home() {
       <footer className="py-4 text-center text-secondary small bg-white border-top">
         <div className="container d-flex justify-content-between align-items-center flex-column flex-md-row">
            <p className="mb-0">&copy; 2025 CornExpert System.</p>
-           <p className="mb-0">Dibuat dengan 🌽 untuk Petani Indonesia</p>
+           <p className="mb-0">Dibuat dengan 🌽 untuk Peternak Indonesia</p>
         </div>
       </footer>
 

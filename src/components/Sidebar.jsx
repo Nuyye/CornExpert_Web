@@ -41,7 +41,7 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
                 <RiSeedlingFill className="text-success" size={24}/>
             </div>
             <div style={{lineHeight: '1.2'}}>
-                <span className="fs-5 fw-bold tracking-wide d-block">CornExpert</span>
+                <span className="fs-5 fw-bold tracking-wide d-block">GoatExpert</span>
                 <span className={`badge ${isAdmin ? 'bg-danger' : 'bg-secondary'} bg-opacity-25 text-white`} style={{fontSize: '9px', letterSpacing: '1px'}}>
                     {isAdmin ? "SUPER ADMIN" : "GUEST MODE"}
                 </span>

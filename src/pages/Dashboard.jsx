@@ -8,11 +8,11 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContaine
 
 // --- DATA DUMMY GRAFIK (Nanti bisa diganti real data) ---
 const dataGrafik = [
-  { name: 'Bulai', kasus: 12 },
-  { name: 'Hawar', kasus: 19 },
-  { name: 'Karat', kasus: 8 },
-  { name: 'Busuk', kasus: 5 },
-  { name: 'Gosong', kasus: 10 },
+  { name: 'Scabies', kasus: 12 },
+  { name: 'Pink Eye', kasus: 19 },
+  { name: 'Mastitis', kasus: 8 },
+  { name: 'Orf', kasus: 5 },
+  { name: 'Bloat', kasus: 10 },
 ];
 
 // --- MODAL CALL CENTER ---
@@ -27,7 +27,8 @@ const CallCenterModal = ({ onClose }) => {
         try {
             const { error } = await supabase.from('masukan').insert([{ nama_pengirim: nama, pesan: pesan }])
             if (error) throw error
-            alert("Terima kasih! Masukan Anda telah terkirim ke Dinas Pertanian.")
+            // UBAH: Dinas Pertanian -> Dinas Peternakan
+            alert("Terima kasih! Masukan Anda telah terkirim ke Dinas Peternakan.")
             onClose()
         } catch (err) {
             alert("Gagal kirim: " + err.message)
@@ -40,19 +41,22 @@ const CallCenterModal = ({ onClose }) => {
         <div className="position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-75 d-flex align-items-center justify-content-center" style={{zIndex: 2000}}>
             <div className="card border-0 shadow-lg rounded-4" style={{width: '500px'}}>
                 <div className="card-header bg-white border-0 p-4 d-flex justify-content-between align-items-center">
-                    <h5 className="fw-bold m-0 d-flex align-items-center gap-2"><RiCustomerService2Line className="text-warning"/> Layanan Petani</h5>
+                    {/* UBAH: Layanan Petani -> Layanan Peternak */}
+                    <h5 className="fw-bold m-0 d-flex align-items-center gap-2"><RiCustomerService2Line className="text-warning"/> Layanan Peternak</h5>
                     <button onClick={onClose} className="btn btn-light rounded-circle p-2"><RiCloseLine/></button>
                 </div>
                 <div className="card-body p-4 pt-0">
-                    <p className="text-muted small">Silakan sampaikan kendala lapangan, kritik, atau saran untuk Dinas Pertanian.</p>
+                    {/* UBAH: Dinas Pertanian -> Dinas Peternakan */}
+                    <p className="text-muted small">Silakan sampaikan kendala lapangan, kritik, atau saran untuk Dinas Peternakan.</p>
                     <form onSubmit={kirimMasukan}>
                         <div className="mb-3">
                             <label className="form-label small fw-bold">NAMA ANDA (Opsional)</label>
-                            <input type="text" className="form-control" placeholder="Petani Jagung Pohuwato" value={nama} onChange={e => setNama(e.target.value)} />
+                            {/* UBAH: Petani Jagung Pohuwato -> Peternak Kambing Banuroja */}
+                            <input type="text" className="form-control" placeholder="Peternak Kambing Banuroja" value={nama} onChange={e => setNama(e.target.value)} />
                         </div>
                         <div className="mb-3">
                             <label className="form-label small fw-bold">PESAN / LAPORAN</label>
-                            <textarea className="form-control" rows="4" required placeholder="Lapor pak, ada wabah baru di desa..." value={pesan} onChange={e => setPesan(e.target.value)}></textarea>
+                            <textarea className="form-control" rows="4" required placeholder="Lapor pak, ada indikasi kambing kembung di desa..." value={pesan} onChange={e => setPesan(e.target.value)}></textarea>
                         </div>
                         <button disabled={sending} className="btn btn-success w-100 rounded-pill fw-bold">
                             {sending ? "Mengirim..." : <><FiSend className="me-2"/> Kirim Laporan</>}
@@ -106,8 +110,8 @@ const Dashboard = () => {
       {/* HEADER */}
       <div className="d-flex justify-content-between align-items-center mb-5 mt-2">
         <div>
-          <h2 className="fw-bold text-dark mb-1">Overview Ladang</h2>
-          <p className="text-muted mb-0">Selamat datang kembali! Pantau kondisi pertanian hari ini.</p>
+          <h2 className="fw-bold text-dark mb-1">Overview Peternakan</h2>
+          <p className="text-muted mb-0">Selamat datang kembali! Pantau kondisi kandang hari ini.</p>
         </div>
         <div className="d-flex align-items-center gap-2 bg-white px-4 py-2 rounded-pill shadow-sm border">
            <div className="spinner-grow spinner-grow-sm text-success" role="status"></div>
@@ -149,8 +153,8 @@ const Dashboard = () => {
                 <div className="card-body p-4 position-relative" style={{zIndex: 2}}>
                     <div className="d-flex justify-content-between align-items-center">
                         <div>
-                            <h4 className="fw-bold mb-2">Punya Masalah Pertanian?</h4>
-                            <p className="opacity-75 mb-0" style={{maxWidth: '400px'}}>Kirim laporan atau kritik langsung ke Dinas Pertanian.</p>
+                            <h4 className="fw-bold mb-2">Punya Masalah Peternakan?</h4>
+                            <p className="opacity-75 mb-0" style={{maxWidth: '400px'}}>Kirim laporan atau kritik langsung ke Dinas Peternakan.</p>
                         </div>
                         <button onClick={() => setShowCallCenter(true)} className="btn btn-warning text-dark fw-bold rounded-pill px-4 shadow-sm">
                             Hubungi Call Center

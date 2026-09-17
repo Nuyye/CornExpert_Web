@@ -93,7 +93,7 @@ const Topbar = () => {
             {/* Profil Kanan */}
             <div className="d-flex align-items-center gap-3">
                 <div className="text-end d-none d-md-block" style={{lineHeight: '1.2'}}>
-                    <span className="d-block fw-bold small">Admin Corn</span>
+                    <span className="d-block fw-bold small">Admin Ternak</span>
                     <span className="text-muted" style={{fontSize: '10px'}}>Super User</span>
                 </div>
                 <div className="bg-success text-white rounded-circle d-flex align-items-center justify-content-center fw-bold shadow-sm" style={{width: '40px', height: '40px'}}>

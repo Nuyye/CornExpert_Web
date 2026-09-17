@@ -42,7 +42,7 @@ const Register = () => {
                 <RiSeedlingFill size={40} className="text-success" />
             </div>
             <h3 className="fw-bold text-dark">Buat Akun Baru</h3>
-            <p className="text-muted small">Gabung komunitas CornExpert sekarang.</p>
+            <p className="text-muted small">Gabung komunitas GoatExpert sekarang.</p>
           </div>
 
           <form onSubmit={handleRegister}>

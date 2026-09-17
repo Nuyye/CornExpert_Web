@@ -40,7 +40,7 @@ const Login = () => {
             <div className="bg-success bg-opacity-10 p-3 rounded-circle d-inline-flex mb-3">
                 <RiSeedlingFill size={40} className="text-success" />
             </div>
-            <h4 className="fw-bold text-dark">Welcome Petani!</h4>
+            <h4 className="fw-bold text-dark">Welcome Peternak!</h4>
             <p className="text-muted small">Silakan masuk untuk akses sistem.</p>
           </div>
 
