@@ -77,19 +77,19 @@ function Home() {
                 onMouseOver={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
                 onMouseOut={(e) => e.currentTarget.style.transform = 'scale(1)'}
               >
-                 Mulai Diagnosa Sekarang <FiArrowRight />
+                 Mulai Diagnosis Sekarang <FiArrowRight />
               </Link>
               
               <button className="btn btn-outline-light btn-lg rounded-pill px-5 py-3 fw-bold d-flex align-items-center justify-content-center gap-2"
                  style={{ backdropFilter: 'blur(5px)' }}>
-                 <FiPlay /> Demo Video
+                 <FiPlay /> Coming Soon
               </button>
             </div>
 
             <div className="row mt-5 pt-4 justify-content-center g-4 text-white">
                <div className="col-4 col-md-2 border-end border-white border-opacity-25">
-                 <h3 className="fw-bold mb-0">98%</h3>
-                 <small className="text-white-50">Akurasi</small>
+                 <h3 className="fw-bold mb-0">9 Penyakit</h3>
+                 <small className="text-white-50">31 Gejala</small>
                </div>
                <div className="col-4 col-md-2 border-end border-white border-opacity-25">
                  <h3 className="fw-bold mb-0">2s</h3>
